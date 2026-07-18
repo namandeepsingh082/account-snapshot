@@ -1,0 +1,6 @@
+node_modules/
+src/assets/config.js
+.zcli.json
+*.log
+.DS_Store
+dist/

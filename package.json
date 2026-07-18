@@ -1,0 +1,12 @@
+{
+  "name": "account-snapshot",
+  "version": "1.0.0",
+  "description": "A Zendesk Support sidebar app that surfaces live, read-only account context (escalations, health, CSAT, open-ticket counts) to agents on ticket load.",
+  "scripts": {
+    "test": "node --test",
+    "lint": "node -c src/assets/logic.js && node -c src/assets/main.js"
+  },
+  "keywords": ["zendesk", "zaf", "sidebar-app", "automation", "integration", "support-engineering"],
+  "license": "MIT",
+  "private": true
+}

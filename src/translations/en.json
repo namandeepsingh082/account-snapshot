@@ -1,0 +1,8 @@
+{
+  "app": {
+    "name": "Account Snapshot",
+    "short_description": "Live account context for the ticket's requester and organization.",
+    "long_description": "A Zendesk Support sidebar app that surfaces read-only account context on ticket load: a banner note, active escalations, account health, recent bad CSAT, open ticket counts for requester and organization, and premium-support status.",
+    "installation_instructions": "Copy config/config.example.js to src/assets/config.js and set your field keys/IDs. See README for details."
+  }
+}
